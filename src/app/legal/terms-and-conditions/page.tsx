@@ -37,9 +37,30 @@ const TERMS = [
   },
   {
     num: "04",
-    title: "SANCTUARY HOUSE PRINCIPLES",
+    title: "PRICING & INCLUSIONS",
     body: [
-      "MARZANA is a tranquil, family-oriented, alcohol-free and 100% halal hospitality sanctuary inside UNESCO-listed Galle Fort. We kindly ask all guests to preserve quiet courtyard hours after 10:00 PM and refrain from bringing alcohol onto the property.",
+      "All published nightly suite rates are quoted in USD inclusive of daily 100% halal courtyard breakfast, high-speed fibre Wi-Fi, and sanctuary prayer hall access. Local statutory hospitality levies are transparently itemized at confirmation.",
+    ],
+  },
+  {
+    num: "05",
+    title: "GUEST RESPONSIBILITIES & HOUSE PRINCIPLES",
+    body: [
+      "MARZANA is a tranquil, family-oriented, alcohol-free and 100% halal hospitality sanctuary inside UNESCO-listed Galle Fort. Guests are kindly asked to preserve quiet courtyard hours after 10:00 PM and refrain from bringing alcohol onto the property.",
+    ],
+  },
+  {
+    num: "06",
+    title: "INTELLECTUAL PROPERTY",
+    body: [
+      "All architectural photography, brand emblems, editorial copy, and design compositions published on this website remain the intellectual property of MARZANA Galle Fort and may not be reproduced commercially without written permission.",
+    ],
+  },
+  {
+    num: "07",
+    title: "CONTACT",
+    body: [
+      `Questions regarding reservation terms or special group arrangements may be addressed to ${BRAND.reservationsEmail} or ${BRAND.phone}.`,
     ],
   },
 ] as const;

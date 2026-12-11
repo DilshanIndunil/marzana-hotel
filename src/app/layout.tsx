@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import React from "react";
-import { Codystar, Geist_Mono, Inter } from "next/font/google";
+import { Doto, Geist_Mono, Inter } from "next/font/google";
 import "./globals.css";
 import { BRAND } from "@/data/brand";
 import { Navbar } from "@/components/Navbar";
@@ -20,11 +20,11 @@ const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
 });
 
-const codystar = Codystar({
+const doto = Doto({
   subsets: ["latin"],
-  weight: ["400"],
+  axes: ["ROND"],
   display: "swap",
-  variable: "--font-codystar",
+  variable: "--font-doto",
 });
 
 export const metadata: Metadata = {
@@ -67,7 +67,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${geistMono.variable} ${codystar.variable}`}
+      className={`${inter.variable} ${geistMono.variable} ${doto.variable}`}
       suppressHydrationWarning
     >
       <body>

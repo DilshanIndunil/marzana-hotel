@@ -21,7 +21,7 @@ const SERVICE_LINKS = [
   { label: "Reservations", href: "/booking" },
   { label: "Contact", href: "/contact" },
   { label: "FAQs", href: "/faq" },
-  { label: "Guest Information", href: "/experience" },
+  { label: "Guest Information", href: "/faq" },
 ] as const;
 
 export function Footer() {
@@ -38,7 +38,7 @@ export function Footer() {
 
   return (
     <footer className="bg-[var(--white)] border-t border-[var(--line)] pt-16 md:pt-20 pb-7">
-      <div className="container-marzana">
+      <div className="container-marzana-wide">
         {/* Top 4-Column Editorial Directory */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
           {/* Col 1: Brand, Bio, Contact */}
@@ -143,7 +143,7 @@ export function Footer() {
           className="mt-14 md:mt-20 mb-8 select-none overflow-hidden text-center"
           aria-hidden="true"
         >
-          <p className="type-dot text-[clamp(48px,12.5vw,176px)] text-[var(--ink)] tracking-[0.06em] leading-none">
+          <p className="type-dot text-[clamp(52px,13.5vw,196px)] text-[var(--ink)] tracking-[0.06em] leading-none">
             MARZANA
           </p>
         </div>

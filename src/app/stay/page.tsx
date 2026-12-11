@@ -28,7 +28,7 @@ export default function StayPage() {
         primaryCta={{ label: "BOOK YOUR STAY", href: "/booking" }}
       />
 
-      {/* SEC 02 — THREE DETAILED ROOM COLLECTIONS */}
+      {/* SEC 02 — THREE FRAMED ROOM COLLECTION CARDS (Exact Noorvella /stay Anatomy) */}
       <section className="py-20 md:py-28 bg-[var(--white)]">
         <div className="container-marzana">
           <Reveal y={40} className="max-w-[760px]">
@@ -40,49 +40,44 @@ export default function StayPage() {
             </p>
           </Reveal>
 
-          <div className="mt-14 divide-y divide-[var(--line)] border-y border-[var(--line)]">
-            {MARZANA_ROOMS.map((room, idx) => (
-              <Reveal key={room.slug} y={40} delay={idx * 80}>
-                <article className="py-12 md:py-16 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-                  <div className="lg:col-span-6 aspect-[16/11] w-full overflow-hidden bg-[var(--alabaster)]">
-                    <img
-                      src={room.image}
-                      alt={room.name}
-                      className="h-full w-full object-cover"
-                      loading="lazy"
-                    />
-                  </div>
-
-                  <div className="lg:col-span-6 space-y-5">
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <span className="type-eyebrow text-[var(--cobalt)]">
-                        {room.specsLine}
-                      </span>
-                      <span className="type-eyebrow text-[var(--ink)]">
-                        FROM {room.priceLabel}
-                      </span>
-                    </div>
-
-                    <h3 className="type-h3 !text-[28px] sm:!text-[34px]">{room.name}</h3>
-                    <p className="type-lead">{room.shortDescription}</p>
-                    <p className="type-mono">{room.introCopy}</p>
-
-                    <div className="pt-3 flex flex-wrap items-center gap-3">
-                      <MarzanaButton
-                        label="VIEW DETAILS"
-                        href={`/stay/${room.slug}`}
-                        variant="dark"
-                      />
-                      <MarzanaButton
-                        label="BOOK THIS ROOM"
-                        href={`/booking?room=${room.slug}`}
-                        variant="outline-dark"
+          <div className="mt-14 space-y-8">
+            {MARZANA_ROOMS.map((room, idx) => {
+              const roomNum = `0${idx + 1}`;
+              const fullSpecs = `${room.size} • ${room.guests} • ${room.bed} • PRIVATE BATHROOM • AIR CONDITIONING • COMPLIMENTARY WI-FI`;
+              return (
+                <Reveal key={room.slug} y={40} delay={idx * 80}>
+                  <article className="marzana-room-card grid grid-cols-1 lg:grid-cols-12 items-stretch">
+                    <div className="lg:col-span-6 aspect-[16/11] lg:aspect-auto lg:min-h-[380px] w-full overflow-hidden bg-[var(--alabaster)]">
+                      <img
+                        src={room.image}
+                        alt={room.name}
+                        className="h-full w-full object-cover"
+                        loading="lazy"
                       />
                     </div>
-                  </div>
-                </article>
-              </Reveal>
-            ))}
+
+                    <div className="lg:col-span-6 p-7 sm:p-10 lg:p-12 flex flex-col justify-between gap-7">
+                      <div className="space-y-4">
+                        <SectionEyebrow index={roomNum} label={room.category} />
+                        <h3 className="type-h3 !text-[26px] sm:!text-[32px]">{room.name}</h3>
+                        <p className="type-lead">{room.shortDescription}</p>
+                        <p className="py-4 border-y border-[var(--line)] type-eyebrow text-[var(--muted)] leading-[1.8]">
+                          {fullSpecs}
+                        </p>
+                      </div>
+
+                      <div>
+                        <MarzanaButton
+                          label="VIEW DETAILS"
+                          href={`/stay/${room.slug}`}
+                          variant="outline-dark"
+                        />
+                      </div>
+                    </div>
+                  </article>
+                </Reveal>
+              );
+            })}
           </div>
         </div>
       </section>

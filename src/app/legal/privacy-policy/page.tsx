@@ -37,9 +37,23 @@ const SECTIONS = [
   },
   {
     num: "04",
+    title: "THIRD-PARTY SERVICES",
+    body: [
+      "Our Contact page embeds Google Maps solely to help you navigate to 28 Pedlar Street inside Galle Fort, and optional WhatsApp buttons open direct chats with our reservations desk. We do not sell or share guest data with advertising networks.",
+    ],
+  },
+  {
+    num: "05",
     title: "YOUR PRIVACY RIGHTS",
     body: [
-      `You may request access to, correction of, or deletion of your personal records at any time by writing to ${BRAND.email}. We respond to all privacy enquiries within five working days.`,
+      "You have the right to request access to, correction of, or deletion of personal records held from your reservation enquiries at any time.",
+    ],
+  },
+  {
+    num: "06",
+    title: "CONTACT",
+    body: [
+      `For any privacy questions or data requests, write directly to ${BRAND.email} or call ${BRAND.phone}. We respond within five working days.`,
     ],
   },
 ] as const;

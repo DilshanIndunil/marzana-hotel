@@ -152,8 +152,26 @@ export default function WellnessPage() {
         </div>
       </section>
 
+      {/* SEC 05 — MAKE TIME FOR YOURSELF (Exact Noorvella /wellness Quiet Band) */}
+      <section className="py-24 md:py-28 bg-[var(--white)]">
+        <div className="container-marzana">
+          <Reveal y={30} className="mx-auto max-w-[780px] text-center space-y-6">
+            <SectionEyebrow index="05" label="PERSONAL WELLBEING" centered />
+            <h2 className="type-h2">MAKE TIME FOR YOURSELF.</h2>
+            <p className="mx-auto max-w-[580px] type-lead">
+              Every herbal bathhouse session is reserved exclusively for you or your family,
+              prepared with warm southern botanicals and unhurried quietude.
+            </p>
+            <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
+              <MarzanaButton label="BOOK A PRIVATE SESSION" href="/contact" variant="dark" />
+              <MarzanaButton label="EXPLORE SUITES" href="/stay" variant="outline-dark" />
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
       <CtaBanner
-        eyebrowIndex="05"
+        eyebrowIndex="06"
         eyebrowLabel="QUIET SANCTUARY"
         title="A CALMER WAY TO STAY IN GALLE FORT."
       />

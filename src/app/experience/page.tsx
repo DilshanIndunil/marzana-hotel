@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import React from "react";
-import { EXPERIENCE_PILLARS, GUEST_SERVICES, TESTIMONIALS } from "@/data/brand";
+import { EXPERIENCE_PILLARS, GALLERY_TILES, GUEST_SERVICES } from "@/data/brand";
 import { PageHero } from "@/components/PageHero";
 import { SectionEyebrow } from "@/components/SectionEyebrow";
 import { NumberedList } from "@/components/NumberedList";
@@ -20,7 +20,7 @@ export default function ExperiencePage() {
       <PageHero
         eyebrowIndex="01"
         eyebrowLabel="THE MARZANA EXPERIENCE"
-        title="HOSPITALITY DESIGNED AROUND YOUR RHYTHM."
+        title="MORE THAN A DESTINATION. A FEELING."
         description="From chilled king-coconut arrival greetings to private Galle Fort storytelling walks and 24/7 WhatsApp concierge care — every moment unfolds with calm sincerity."
         image="/images/intro-courtyard.jpg"
         imageAlt="Sunlit whitewashed coral-stone colonnade at MARZANA Galle Fort"
@@ -34,9 +34,7 @@ export default function ExperiencePage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
             <Reveal y={40} className="lg:col-span-7">
               <SectionEyebrow index="02" label="FOUR PILLARS OF HOSTING" />
-              <h2 className="mt-5 type-h2">
-                QUIET DETAILS THAT MAKE EVERY STAY FEEL EFFORTLESS.
-              </h2>
+              <h2 className="mt-5 type-h2">DESIGNED AROUND THE WAY YOU TRAVEL.</h2>
             </Reveal>
             <Reveal y={40} delay={120} className="lg:col-span-5">
               <p className="type-mono">
@@ -79,7 +77,7 @@ export default function ExperiencePage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             <Reveal y={40} className="lg:col-span-5 space-y-6">
               <SectionEyebrow index="03" label="GUEST SERVICES" />
-              <h2 className="type-h2">PERSONAL CARE FROM TOUCHDOWN TO DEPARTURE.</h2>
+              <h2 className="type-h2">HERE WHEN YOU NEED US.</h2>
               <p className="type-lead">
                 Our Galle Fort concierge coordinates Colombo airport transfers, private
                 coastal dining, bathhouse reservations, and bespoke family outings before
@@ -97,23 +95,35 @@ export default function ExperiencePage() {
         </div>
       </section>
 
-      {/* SEC 04 — GUEST REFLECTIONS */}
-      <section className="py-20 md:py-28 bg-[var(--white)]">
+      {/* SEC 04 — BEAUTY IN EVERY LITTLE DETAIL (Exact Noorvella /experience Square Gallery) */}
+      <section id="gallery" className="scroll-mt-20 py-20 md:py-28 bg-[var(--white)]">
         <div className="container-marzana">
-          <Reveal y={40} className="max-w-[700px]">
-            <SectionEyebrow index="04" label="GUEST STORIES" />
-            <h2 className="mt-5 type-h2">WORDS FROM THOSE WHO HAVE STAYED.</h2>
+          <Reveal y={40} className="mx-auto max-w-[760px] text-center">
+            <SectionEyebrow index="04" label="A GLIMPSE OF MARZANA" centered />
+            <h2 className="mt-5 type-h2">BEAUTY IN EVERY LITTLE DETAIL.</h2>
+            <p className="mt-4 mx-auto max-w-[540px] type-lead">
+              Sunlit coral-stone arches, woven organic linens, candlelit alcoves, and warm
+              Indian Ocean breezes across our sanctuary.
+            </p>
           </Reveal>
 
-          <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-6">
-            {TESTIMONIALS.map((t, idx) => (
-              <Reveal key={t.author} y={40} delay={idx * 90} className="h-full">
-                <div className="marzana-feature-card h-full bg-[var(--alabaster)] border border-[var(--line)] p-7 sm:p-8 flex flex-col justify-between gap-8">
-                  <p className="type-mono !text-[var(--ink)]">{t.quote}</p>
-                  <div className="border-t border-[var(--line)] pt-4 flex items-center justify-between gap-4">
-                    <span className="type-eyebrow text-[var(--ink)]">{t.author}</span>
-                    <span className="type-eyebrow text-[var(--cobalt)]">{t.meta}</span>
-                  </div>
+          <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {GALLERY_TILES.map((tile, idx) => (
+              <Reveal key={tile.label} y={40} delay={(idx % 3) * 80}>
+                <div className="group relative aspect-square w-full overflow-hidden bg-[var(--alabaster)]">
+                  <img
+                    src={tile.image}
+                    alt={tile.label}
+                    className="h-full w-full object-cover"
+                    loading="lazy"
+                  />
+                  <span className="marzana-gallery-tag absolute bottom-4 left-4 inline-flex items-center gap-2 px-3.5 py-1.5 type-eyebrow">
+                    <span
+                      className="marzana-gallery-tag-dot h-1.5 w-1.5 rounded-full shrink-0"
+                      aria-hidden="true"
+                    />
+                    <span>{tile.label}</span>
+                  </span>
                 </div>
               </Reveal>
             ))}
@@ -124,7 +134,7 @@ export default function ExperiencePage() {
       <CtaBanner
         eyebrowIndex="05"
         eyebrowLabel="PERSONAL HOSPITALITY"
-        title="BEGIN YOUR GALLE FORT CHAPTER."
+        title="MAKE EVERY MOMENT MEANINGFUL."
       />
     </div>
   );

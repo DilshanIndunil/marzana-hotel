@@ -24,8 +24,8 @@ export function SectionEyebrow({
         {index}
       </span>
       <span
-        className={`inline-block h-[1px] w-7 shrink-0 ${
-          dark ? "bg-white/45" : "bg-[var(--ink)]/30"
+        className={`inline-block h-[1px] w-8 shrink-0 ${
+          dark ? "bg-white/60" : "bg-[#4a4a4a]"
         }`}
         aria-hidden="true"
       />

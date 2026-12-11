@@ -11,9 +11,11 @@ export interface NumberedRowItem {
 export function NumberedList({
   items,
   dark = false,
+  compact = false,
 }: {
   items: readonly NumberedRowItem[];
   dark?: boolean;
+  compact?: boolean;
 }) {
   return (
     <div
@@ -42,7 +44,7 @@ export function NumberedList({
                 >
                   {item.title}
                 </h6>
-                {item.text && (
+                {!compact && item.text && (
                   <p
                     className={`mt-1.5 type-mono ${
                       dark ? "!text-[var(--white-glass)]" : ""

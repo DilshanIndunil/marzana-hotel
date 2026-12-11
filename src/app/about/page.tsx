@@ -88,11 +88,25 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* SEC 04 — BY THE NUMBERS (COBALT ACCENT STRIP) */}
+      {/* SEC 04 — CENTERED PHILOSOPHY MANIFESTO (Exact Noorvella /about Band) */}
+      <section className="py-24 md:py-28 bg-[var(--white)]">
+        <div className="container-marzana">
+          <Reveal y={30} className="mx-auto max-w-[800px] text-center space-y-6">
+            <SectionEyebrow index="04" label="OUR PROMISE" centered />
+            <h2 className="type-h2">YOUR COMFORT IS ALWAYS AT THE HEART OF WHAT WE DO.</h2>
+            <p className="mx-auto max-w-[580px] type-lead">
+              From discreet family check-in and 100% halal dining to silent sunlit prayer
+              spaces, every choice inside our walls honours the way you wish to travel.
+            </p>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* SEC 05 — BY THE NUMBERS (CHARCOAL DOT-MATRIX STRIP) */}
       <section className="py-20 md:py-24 bg-[var(--charcoal)] text-[var(--white)]">
         <div className="container-marzana">
           <Reveal y={32}>
-            <SectionEyebrow index="04" label="AT A GLANCE" dark />
+            <SectionEyebrow index="05" label="AT A GLANCE" dark />
           </Reveal>
           <div className="mt-10 grid grid-cols-2 lg:grid-cols-4 gap-8 border-t border-white/15 pt-10">
             {STATS_KPIS.map((kpi, idx) => (
@@ -108,9 +122,9 @@ export default function AboutPage() {
       </section>
 
       <CtaBanner
-        eyebrowIndex="05"
+        eyebrowIndex="06"
         eyebrowLabel="WELCOME TO MARZANA"
-        title="EXPERIENCE GALLE FORT WITH QUIET HEART."
+        title="WE WOULD LOVE TO WELCOME YOU."
       />
     </div>
   );

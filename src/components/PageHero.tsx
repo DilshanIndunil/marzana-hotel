@@ -29,7 +29,9 @@ export function PageHero({
   return (
     <section
       className={`relative w-full overflow-hidden bg-[var(--charcoal)] flex items-end ${
-        tall ? "min-h-[calc(100svh-72px)] min-h-[620px]" : "min-h-[540px] lg:min-h-[640px]"
+        tall
+          ? "min-h-[620px] h-[calc(100svh-112px)] max-h-[800px]"
+          : "min-h-[540px] lg:min-h-[620px]"
       }`}
     >
       {/* Frame-1 LCP Hero Photo (Single-download <picture> when mobile portrait provided) */}
